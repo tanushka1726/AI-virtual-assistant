@@ -45,7 +45,7 @@ function takeCommand(message) {
       minute: "numeric",
     });
     speak(time.replace("Siri", ""));
-  } else if (message.includes("What is today date")) {
+  } else if (message.includes("What is today's date")) {
     let date = new Date().toLocaleString(undefined, {
       day: "numeric",
       month: "short",
